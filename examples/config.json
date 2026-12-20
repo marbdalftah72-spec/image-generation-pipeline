@@ -1,0 +1,1 @@
+{"data_file":"output/pipeline.json","default_format":"svg","default_height":768,"default_palette":"forest","default_style":"landscape","default_width":1024,"include_title":true,"max_batch":100,"max_count":16,"output_dir":"output","save_artifacts":true,"worker_name":"local"}

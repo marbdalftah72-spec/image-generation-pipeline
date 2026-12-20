@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "image-generation-pipeline"
+version = "1.0.0"
+description = "Deterministic procedural image generation pipeline (stdlib only)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+image-pipeline = "image_pipeline.cli:main"
+
+[tool.setuptools]
+packages = ["image_pipeline"]
