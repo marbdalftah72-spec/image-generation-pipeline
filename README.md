@@ -136,3 +136,14 @@ storage, the queue, reporting, config, metrics, the API, and the CLI.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+
+---
+
+## 🖼️ Project Snapshot
+
+![Image Generation Pipeline cover](https://capsule-render.vercel.app/api?type=waving&color=0:42275a,100:734b6d&height=160&section=header&text=Image%20Generation%20Pipeline&fontSize=38&fontColor=ffffff&animation=fadeIn)
+
+![Image Generation Pipeline repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=image-generation-pipeline&theme=tokyonight&hide_border=true)
+
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
