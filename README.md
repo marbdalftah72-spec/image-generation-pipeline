@@ -147,3 +147,32 @@ MIT — see [LICENSE](LICENSE).
 ![Image Generation Pipeline repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=image-generation-pipeline&theme=tokyonight&hide_border=true)
 
 [🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
+
+---
+
+<p align="center"><img src="assets/logo.svg" alt="Image Generation Pipeline logo" width="180"></p>
+
+![Image Generation Pipeline banner](assets/banner.svg)
+
+![Pipeline stages](assets/pipeline-diagram.svg)
+
+## Reproducibility, verified
+
+Same seed + same request = byte-identical output. Measured 2026-12-23:
+seed `7`, style `landscape`, palette `ocean` produced a 9,768-byte SVG
+with SHA-256 `9328f8cc062eb12750b4d071d6f81a15ddfbaf54209448c8242cb3edba0b78d4`
+on both runs, and the full suite passes (94 tests).
+
+- [Reproducibility guide](docs/reproducibility.md) — method, measured
+  reference values, and the visual-identity assets
+- [`examples/determinism_check.py`](examples/determinism_check.py) —
+  runnable proof, exits non-zero on any byte difference
+- [Contributing](CONTRIBUTING.md) · [Security policy](SECURITY.md)
+
+| Asset | File |
+|---|---|
+| ![Logo](assets/logo.svg) | `assets/logo.svg` |
+| Banner 1280×320 | `assets/banner.svg` |
+| Stage diagram | `assets/pipeline-diagram.svg` |
+
+Author: Ammar Abdel Fattah — [GitHub](https://github.com/marbdalftah72-spec) · [Portfolio](https://marbdalftah72-spec.github.io/portfolio/)

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Image Generation Pipeline logo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e3a5f"/><stop offset="0.55" stop-color="#0e7490"/><stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fde68a"/><stop offset="1" stop-color="#f97316"/>
+    </linearGradient>
+  </defs>
+  <rect x="24" y="24" width="464" height="464" rx="88" fill="url(#bg)"/>
+  <rect x="72" y="72" width="368" height="300" rx="28" fill="#0b1220" opacity="0.35"/>
+  <circle cx="336" cy="168" r="52" fill="url(#sun)"/>
+  <path d="M72 372 L196 232 L272 316 L332 252 L440 372 Z" fill="#e0f2fe" opacity="0.92"/>
+  <path d="M72 372 L168 276 L240 372 Z" fill="#38bdf8" opacity="0.85"/>
+  <path d="M96 420 h320" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity="0.9"/>
+  <circle cx="128" cy="420" r="14" fill="#ffffff"/><circle cx="256" cy="420" r="14" fill="#fde68a"/><circle cx="384" cy="420" r="14" fill="#ffffff"/>
+  <text x="256" y="472" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">Image Generation Pipeline</text>
+</svg>

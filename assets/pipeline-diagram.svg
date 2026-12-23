@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="240" viewBox="0 0 1280 240" role="img" aria-label="Pipeline stages diagram">
+  <rect width="1280" height="240" rx="24" fill="#0f172a"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">
+    <g><rect x="40" y="80" width="160" height="80" rx="16" fill="#1d4ed8"/><text x="120" y="128">Validate</text></g>
+    <g><rect x="248" y="80" width="160" height="80" rx="16" fill="#0e7490"/><text x="328" y="128">Parse</text></g>
+    <g><rect x="456" y="80" width="160" height="80" rx="16" fill="#15803d"/><text x="536" y="128">Style</text></g>
+    <g><rect x="664" y="80" width="160" height="80" rx="16" fill="#b45309"/><text x="744" y="128">Compose</text></g>
+    <g><rect x="872" y="80" width="160" height="80" rx="16" fill="#be185d"/><text x="952" y="128">Render</text></g>
+    <g><rect x="1080" y="80" width="160" height="80" rx="16" fill="#6d28d9"/><text x="1160" y="128">Persist</text></g>
+  </g>
+  <g stroke="#e2e8f0" stroke-width="5" fill="none"><path d="M204 120h36M412 120h36M620 120h36M828 120h36M1036 120h36"/></g>
+  <text x="640" y="52" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="800" fill="#f8fafc">Image Generation Pipeline — stage flow</text>
+  <text x="640" y="208" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#cbd5e1">Every stage is seeded and checksummed, so a request replays byte for byte.</text>
+</svg>
