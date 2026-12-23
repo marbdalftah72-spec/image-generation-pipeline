@@ -12,7 +12,7 @@ generations are reproducible and testable.
 ## Quick start
 
 ```bash
-cd project20-image-generation-pipeline
+cd image-generation-pipeline
 
 # Generate one image (writes output/<slug>-<seed>.svg + output/pipeline.json)
 python3 -m image_pipeline generate "a calm ocean at sunset" --style landscape --palette ocean
